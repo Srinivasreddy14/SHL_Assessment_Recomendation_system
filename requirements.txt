@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+python-multipart
+jinja2
+pandas
+openpyxl
+langchain-google-genai
+langchain-community
+faiss-cpu
+python-dotenv
